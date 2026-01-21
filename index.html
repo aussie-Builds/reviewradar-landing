@@ -1,336 +1,288 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ReviewRadar - Monitor & Manage Your Reviews</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ReviewRadar - AI-Powered Review Monitoring</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background: #fafafa;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      padding: 20px 0;
+      background: #fff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #4f46e5;
+    }
+
+    .logo span {
+      color: #1a1a2e;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 80px 0 60px;
+      text-align: center;
+      background: linear-gradient(180deg, #fff 0%, #f5f5ff 100%);
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: #1a1a2e;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #64748b;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Beta Box */
+    .beta-box {
+      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+      border-radius: 16px;
+      padding: 48px;
+      margin: 40px auto;
+      max-width: 560px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(79, 70, 229, 0.3);
+    }
+
+    .beta-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .beta-box h2 {
+      color: #fff;
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    .beta-box .offer {
+      color: #c7d2fe;
+      font-size: 16px;
+      margin-bottom: 28px;
+    }
+
+    .signup-form {
+      display: flex;
+      gap: 12px;
+      max-width: 420px;
+      margin: 0 auto;
+    }
+
+    .signup-form input {
+      flex: 1;
+      padding: 14px 18px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .signup-form input:focus {
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+    }
+
+    .signup-form button {
+      padding: 14px 28px;
+      background: #1a1a2e;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .signup-form button:hover {
+      background: #2d2d44;
+    }
+
+    /* Features */
+    .features {
+      padding: 80px 0;
+    }
+
+    .features h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 48px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+    }
+
+    .feature {
+      background: #fff;
+      padding: 32px;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      background: #eef2ff;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .feature h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+    }
+
+    .feature p {
+      color: #64748b;
+      font-size: 15px;
+    }
+
+    .feature .badge {
+      display: inline-block;
+      background: #fef3c7;
+      color: #92400e;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 12px;
+      margin-top: 12px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 0;
+      text-align: center;
+      color: #94a3b8;
+      font-size: 14px;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .beta-box {
+        padding: 32px 24px;
+        margin: 24px 16px;
+      }
+
+      .beta-box h2 {
+        font-size: 22px;
+      }
+
+      .signup-form {
+        flex-direction: column;
+      }
+
+      .signup-form button {
+        width: 100%;
+      }
+    }
+  </style>
 </head>
 <body>
-    <header class="header">
-        <nav class="nav">
-            <div class="logo">
-                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor"/>
-                </svg>
-                <span class="logo-text">ReviewRadar</span>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#features">Features</a></li>
-                <li><a href="#how-it-works">How It Works</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-            </ul>
-            <div class="nav-actions">
-                <a href="#" class="btn btn-secondary">Sign In</a>
-                <a href="#" class="btn btn-primary">Get Started</a>
-            </div>
-            <button class="mobile-menu-btn" aria-label="Toggle menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </nav>
-    </header>
+  <header>
+    <div class="container">
+      <div class="logo">Review<span>Radar</span></div>
+    </div>
+  </header>
 
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Monitor Your Reviews.<br><span class="gradient-text">Protect Your Reputation.</span></h1>
-                <p class="hero-description">
-                    ReviewRadar helps businesses track, analyze, and respond to customer reviews
-                    across all major platforms in one unified dashboard.
-                </p>
-                <div class="store-input-container">
-                    <div class="store-input-wrapper">
-                        <svg class="input-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M9 22V12H15V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <input
-                            type="url"
-                            id="shopify-url"
-                            class="store-input"
-                            placeholder="Enter your Shopify store URL (e.g., mystore.myshopify.com)"
-                        >
-                    </div>
-                    <button id="analyze-btn" class="btn btn-primary btn-large analyze-btn">
-                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                        Analyze Reviews
-                    </button>
-                </div>
-                <p class="input-hint">Free analysis - No signup required</p>
-                <div class="hero-stats">
-                    <div class="stat">
-                        <span class="stat-number">10K+</span>
-                        <span class="stat-label">Businesses</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">2M+</span>
-                        <span class="stat-label">Reviews Tracked</span>
-                    </div>
-                    <div class="stat">
-                        <span class="stat-number">99.9%</span>
-                        <span class="stat-label">Uptime</span>
-                    </div>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <div class="dashboard-preview">
-                    <div class="preview-header">
-                        <div class="preview-dots">
-                            <span></span><span></span><span></span>
-                        </div>
-                        <span class="preview-title">Dashboard</span>
-                    </div>
-                    <div class="preview-content">
-                        <div class="preview-card">
-                            <div class="preview-rating">
-                                <span class="stars">★★★★★</span>
-                                <span class="rating-value">4.8</span>
-                            </div>
-                            <div class="preview-bar"></div>
-                            <div class="preview-bar short"></div>
-                        </div>
-                        <div class="preview-chart">
-                            <div class="chart-bar" style="height: 60%"></div>
-                            <div class="chart-bar" style="height: 80%"></div>
-                            <div class="chart-bar" style="height: 45%"></div>
-                            <div class="chart-bar" style="height: 90%"></div>
-                            <div class="chart-bar" style="height: 70%"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+  <section class="hero">
+    <div class="container">
+      <h1>Never Miss a Critical Review Again</h1>
+      <p>AI-Powered Review Monitoring for Judge.me Stores</p>
 
-        <section id="reviews-section" class="reviews-section hidden">
-            <div class="preview-mode-banner" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
-                <svg class="preview-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M9 12L11 14L15 10M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                </svg>
-                <span>Live Data - Judge.me Reviews (15 reviews from review-monitor-dev.myshopify.com)</span>
-            </div>
-            <div class="reviews-header">
-                <div class="reviews-title-area">
-                    <h2>Review Analysis</h2>
-                    <p class="store-url-display"></p>
-                </div>
-                <div class="reviews-summary">
-                    <div class="summary-stat">
-                        <span class="summary-number" id="total-reviews">0</span>
-                        <span class="summary-label">Reviews</span>
-                    </div>
-                    <div class="summary-stat">
-                        <span class="summary-number" id="avg-rating">0</span>
-                        <span class="summary-label">Avg Rating</span>
-                    </div>
-                    <div class="summary-stat positive">
-                        <span class="summary-number" id="positive-count">0</span>
-                        <span class="summary-label">Positive</span>
-                    </div>
-                    <div class="summary-stat negative">
-                        <span class="summary-number" id="negative-count">0</span>
-                        <span class="summary-label">Negative</span>
-                    </div>
-                    <div class="summary-stat urgent">
-                        <span class="summary-number" id="urgent-count">0</span>
-                        <span class="summary-label">Urgent</span>
-                    </div>
-                </div>
-            </div>
-            <div class="reviews-cta">
-                <p class="cta-text">Like what you see? Get real-time monitoring for your store.</p>
-                <button class="btn btn-primary btn-large cta-monitor-btn">
-                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
-                        <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                    </svg>
-                    Get Instant Alerts for My Store
-                </button>
-            </div>
-            <div class="reviews-controls">
-                <div class="reviews-filters">
-                    <button class="filter-btn active" data-filter="all">
-                        All <span class="filter-count" id="count-all">0</span>
-                    </button>
-                    <button class="filter-btn" data-filter="positive">
-                        Positive <span class="filter-count" id="count-positive">0</span>
-                    </button>
-                    <button class="filter-btn" data-filter="negative">
-                        Negative <span class="filter-count" id="count-negative">0</span>
-                    </button>
-                    <button class="filter-btn" data-filter="urgent">
-                        Urgent <span class="filter-count" id="count-urgent">0</span>
-                    </button>
-                </div>
-                <div class="reviews-sort">
-                    <span class="sort-label">Sort:</span>
-                    <button class="sort-btn active" data-sort="date-desc">Newest</button>
-                    <button class="sort-btn" data-sort="date-asc">Oldest</button>
-                    <button class="sort-btn" data-sort="rating-desc">Highest</button>
-                    <button class="sort-btn" data-sort="rating-asc">Lowest</button>
-                </div>
-            </div>
-            <div class="reviews-grid" id="reviews-grid">
-                <!-- Reviews will be injected here by JavaScript -->
-            </div>
-        </section>
+      <div class="beta-box">
+        <span class="beta-badge">Limited to 20 Early Users</span>
+        <h2>Free Beta Access</h2>
+        <p class="offer">Beta users get 50% off for life when we launch paid plans</p>
+        <form class="signup-form" action="#" method="POST">
+          <input type="email" name="email" placeholder="Enter your email" required>
+          <button type="submit">Join Beta</button>
+        </form>
+      </div>
+    </div>
+  </section>
 
-        <section id="features" class="features">
-            <div class="section-header">
-                <h2>Everything You Need to Manage Reviews</h2>
-                <p>Powerful features to help you stay on top of your online reputation</p>
-            </div>
-            <div class="features-grid">
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
-                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Real-Time Monitoring</h3>
-                    <p>Get instant notifications when new reviews are posted across any connected platform.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Sentiment Analysis</h3>
-                    <p>AI-powered analysis identifies positive, negative, and neutral sentiment in reviews.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M9 19V13C9 11.8954 9.89543 11 11 11H13C14.1046 11 15 11.8954 15 13V19M3 21H21M5 21V7L12 3L19 7V21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>Multi-Platform Support</h3>
-                    <p>Connect Google, Yelp, Facebook, TripAdvisor, and 20+ other review platforms.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M4 4H20V16H5.17L4 17.17V4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M8 9H16M8 12H12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <h3>Smart Responses</h3>
-                    <p>AI-generated response suggestions help you reply quickly and professionally.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 8V16M12 11V16M8 14V16M6 20H18C19.1046 20 20 19.1046 20 18V6C20 4.89543 19.1046 4 18 4H6C4.89543 4 4 4.89543 4 6V18C4 19.1046 4.89543 20 6 20Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>Analytics Dashboard</h3>
-                    <p>Comprehensive reports and trends to track your reputation over time.</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">
-                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3>Reputation Alerts</h3>
-                    <p>Set custom alerts for rating drops, negative reviews, or keyword mentions.</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="how-it-works" class="how-it-works">
-            <div class="section-header">
-                <h2>How It Works</h2>
-                <p>Three simple steps to start monitoring your reviews</p>
-            </div>
-            <div class="steps">
-                <div class="step">
-                    <div class="step-number">1</div>
-                    <h3>Connect Your Store</h3>
-                    <p>Link your Judge.me store to start importing your customer reviews.</p>
-                </div>
-                <div class="step-connector"></div>
-                <div class="step">
-                    <div class="step-number">2</div>
-                    <h3>AI Analysis</h3>
-                    <p>Our AI analyzes each review for sentiment and urgency level.</p>
-                </div>
-                <div class="step-connector"></div>
-                <div class="step">
-                    <div class="step-number">3</div>
-                    <h3>Get Instant Alerts</h3>
-                    <p>Receive email alerts when critical reviews need your attention.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="cta">
-            <div class="cta-content">
-                <h2>Ready to Protect Your Reputation?</h2>
-                <p>Join thousands of businesses using ReviewRadar to manage their online presence.</p>
-                <a href="#" class="btn btn-primary btn-large">Start Your Free Trial</a>
-                <span class="cta-note">No credit card required</span>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="footer-content">
-            <div class="footer-brand">
-                <div class="logo">
-                    <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="currentColor"/>
-                    </svg>
-                    <span class="logo-text">ReviewRadar</span>
-                </div>
-                <p>Your trusted partner in reputation management.</p>
-            </div>
-            <div class="footer-links">
-                <div class="footer-column">
-                    <h4>Product</h4>
-                    <ul>
-                        <li><a href="#">Features</a></li>
-                        <li><a href="#">Pricing</a></li>
-                        <li><a href="#">Integrations</a></li>
-                        <li><a href="#">API</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Company</h4>
-                    <ul>
-                        <li><a href="#">About</a></li>
-                        <li><a href="#">Blog</a></li>
-                        <li><a href="#">Careers</a></li>
-                        <li><a href="#">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-column">
-                    <h4>Support</h4>
-                    <ul>
-                        <li><a href="#">Help Center</a></li>
-                        <li><a href="#">Documentation</a></li>
-                        <li><a href="#">Status</a></li>
-                        <li><a href="#">Community</a></li>
-                    </ul>
-                </div>
-            </div>
+  <section class="features">
+    <div class="container">
+      <h2>How It Works</h2>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">🔌</div>
+          <h3>Judge.me Integration</h3>
+          <p>Connect your Judge.me account in seconds. We monitor all your product reviews automatically.</p>
+          <span class="badge">More apps coming soon</span>
         </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 ReviewRadar. All rights reserved.</p>
-            <div class="footer-legal">
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms of Service</a>
-            </div>
+        <div class="feature">
+          <div class="feature-icon">🧠</div>
+          <h3>AI Sentiment Analysis</h3>
+          <p>Our AI analyzes every review to detect negative sentiment and urgent issues before they escalate.</p>
         </div>
-    </footer>
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>Instant Email Alerts</h3>
+          <p>Get notified immediately when a critical review needs your attention. Never miss an unhappy customer.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">💬</div>
+          <h3>One-Click Responses</h3>
+          <p>Respond to reviews quickly with AI-suggested replies tailored to each customer's feedback.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <script src="script.js"></script>
+  <footer>
+    <div class="container">
+      &copy; 2026 ReviewRadar. All rights reserved.
+    </div>
+  </footer>
 </body>
 </html>
