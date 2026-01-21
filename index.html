@@ -112,57 +112,6 @@
       background: #2d2d44;
     }
 
-    /* Form Styles */
-    .beta-form {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .beta-form input[type="email"] {
-      padding: 16px 20px;
-      font-size: 16px;
-      border: none;
-      border-radius: 8px;
-      width: 260px;
-      outline: none;
-    }
-
-    .beta-form input[type="email"]::placeholder {
-      color: #9ca3af;
-    }
-
-    .beta-form button {
-      padding: 16px 32px;
-      background: #1a1a2e;
-      color: #fff;
-      border: none;
-      border-radius: 8px;
-      font-size: 16px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.2s;
-    }
-
-    .beta-form button:hover {
-      background: #2d2d44;
-    }
-
-    .success-message {
-      display: none;
-      color: #fff;
-      font-size: 18px;
-      padding: 20px;
-      background: rgba(255, 255, 255, 0.15);
-      border-radius: 8px;
-      margin-top: 8px;
-    }
-
-    .success-message.show {
-      display: block;
-    }
-
     /* Features */
     .features {
       padding: 80px 0;
@@ -265,11 +214,7 @@
         <span class="beta-badge">Limited to 20 Early Users</span>
         <h2>Free Beta Access</h2>
         <p class="offer">Beta users get 50% off for life when we launch paid plans</p>
-        <form class="beta-form" id="beta-form" action="https://formspree.io/f/xojjpzgg" method="POST">
-          <input type="email" name="email" placeholder="Enter your email" required>
-          <button type="submit">Join Beta</button>
-        </form>
-        <div class="success-message" id="success-message">Thanks! Check your email for next steps</div>
+        <a href="mailto:webberscott28@gmail.com?subject=ReviewRadar%20Beta%20Signup" class="beta-button">Join Beta</a>
       </div>
     </div>
   </section>
@@ -308,31 +253,5 @@
       &copy; 2026 ReviewRadar. All rights reserved.
     </div>
   </footer>
-  <script>
-    document.getElementById('beta-form').addEventListener('submit', async function(e) {
-      e.preventDefault();
-
-      const form = e.target;
-      const formData = new FormData(form);
-
-      try {
-        const response = await fetch(form.action, {
-          method: 'POST',
-          body: formData,
-          headers: {
-            'Accept': 'application/json'
-          }
-        });
-
-        if (response.ok) {
-          form.style.display = 'none';
-          document.getElementById('success-message').classList.add('show');
-          form.reset();
-        }
-      } catch (error) {
-        console.error('Error:', error);
-      }
-    });
-  </script>
 </body>
 </html>
