@@ -1,126 +1,58 @@
 {
   "store": {
-    "id": "test-store-001",
-    "name": "Demo Pet Supplies",
-    "domain": "demo-pet-supplies.myshopify.com",
-    "currency": "USD"
+    "name": "review-monitor-dev.myshopify.com",
+    "source": "judge.me"
   },
   "products": [
     {
-      "id": "prod_001",
-      "title": "Premium Dog Food - Chicken & Rice",
-      "handle": "premium-dog-food-chicken-rice",
-      "vendor": "PetNutrition Co",
-      "productType": "Dog Food",
-      "price": "49.99",
-      "imageUrl": "https://placehold.co/400x400?text=Dog+Food"
+      "id": 8361625977017,
+      "title": "The Collection Snowboard: Liquid"
     },
     {
-      "id": "prod_002",
-      "title": "Cozy Cat Bed - Large",
-      "handle": "cozy-cat-bed-large",
-      "vendor": "ComfyPets",
-      "productType": "Cat Beds",
-      "price": "79.99",
-      "imageUrl": "https://placehold.co/400x400?text=Cat+Bed"
+      "id": 8361625911481,
+      "title": "The 3p Fulfilled Snowboard"
     },
     {
-      "id": "prod_003",
-      "title": "Interactive Dog Toy Bundle",
-      "handle": "interactive-dog-toy-bundle",
-      "vendor": "PlayPaws",
-      "productType": "Dog Toys",
-      "price": "34.99",
-      "imageUrl": "https://placehold.co/400x400?text=Dog+Toys"
+      "id": 8361625747641,
+      "title": "The Complete Snowboard"
     },
     {
-      "id": "prod_004",
-      "title": "Natural Flea & Tick Shampoo",
-      "handle": "natural-flea-tick-shampoo",
-      "vendor": "PetCare Naturals",
-      "productType": "Grooming",
-      "price": "18.99",
-      "imageUrl": "https://placehold.co/400x400?text=Pet+Shampoo"
+      "id": 8361625944249,
+      "title": "The Multi-managed Snowboard"
     },
     {
-      "id": "prod_005",
-      "title": "Automatic Pet Water Fountain",
-      "handle": "automatic-pet-water-fountain",
-      "vendor": "HydroPet",
-      "productType": "Accessories",
-      "price": "45.99",
-      "imageUrl": "https://placehold.co/400x400?text=Water+Fountain"
+      "id": 8361625682105,
+      "title": "The Minimal Snowboard"
+    },
+    {
+      "id": 8361625813177,
+      "title": "The Hidden Snowboard"
+    },
+    {
+      "id": 8361625878713,
+      "title": "The Collection Snowboard: Oxygen"
+    },
+    {
+      "id": 8361625551033,
+      "title": "The Videographer Snowboard"
+    },
+    {
+      "id": 8361625649337,
+      "title": "The Collection Snowboard: Hydrogen"
     }
   ],
   "reviews": [
     {
-      "id": "rev_001",
-      "productId": "prod_001",
-      "rating": 5,
-      "title": "My dog absolutely loves this food!",
-      "body": "I've tried so many brands over the years, but this is by far the best. My Golden Retriever used to have digestive issues, but since switching to this food 3 months ago, he's been perfectly healthy. His coat is shinier and he has so much more energy. Worth every penny!",
-      "author": "Sarah M.",
-      "email": "sarah.m@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-15T14:30:00Z",
-      "helpful": 12,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 1,
-        "textScore": 1,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "love",
-          "perfect",
-          "best",
-          "worth",
-          "healthy",
-          "shinier",
-          "energy"
-        ],
-        "negativeWords": [],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_002",
-      "productId": "prod_001",
-      "rating": 4,
-      "title": "Great quality, pricey though",
-      "body": "The ingredients are high quality and my pup enjoys it. Only giving 4 stars because it's a bit expensive compared to similar products. But you get what you pay for I suppose.",
-      "author": "Mike T.",
-      "email": "mike.t@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-14T09:15:00Z",
-      "helpful": 5,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 1,
-        "textScore": 1,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "great",
-          "quality",
-          "enjoys"
-        ],
-        "negativeWords": [],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_003",
-      "productId": "prod_001",
+      "id": 1042864604,
+      "title": "DANGEROUS - Board snapped on first run!",
+      "body": "I am absolutely furious. The board literally snapped in half on my FIRST run down an easy blue slope. This is completely unacceptable and dangerous! I could have been seriously injured. I want a full refund immediately and you should recall these defective boards before someone gets hurt!",
       "rating": 1,
-      "title": "Made my dog sick",
-      "body": "DO NOT BUY! My dog started vomiting within 24 hours of eating this food. I had to take him to the emergency vet. I want a full refund and I'm reporting this to the appropriate authorities. This is unacceptable and dangerous.",
-      "author": "Jennifer K.",
-      "email": "jennifer.k@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-17T18:45:00Z",
-      "helpful": 3,
-      "response": null,
+      "productId": 8361625977017,
+      "productTitle": "The Collection Snowboard: Liquid",
+      "author": "James Wilson",
+      "email": "james.wilson+import_rEbKrVxZWMQ@email.com",
+      "createdAt": "2026-01-18T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "negative",
         "score": -1,
@@ -128,9 +60,8 @@
         "ratingBias": -0.3,
         "positiveWords": [],
         "negativeWords": [
+          "defective",
           "dangerous",
-          "sick",
-          "vomiting",
           "refund",
           "unacceptable"
         ],
@@ -138,42 +69,224 @@
       }
     },
     {
-      "id": "rev_004",
-      "productId": "prod_001",
-      "rating": 5,
-      "title": "Finally found the perfect food",
-      "body": "After years of searching, this is THE food for sensitive stomachs. My French Bulldog has allergies and this is one of the few foods he can eat without issues. Highly recommend!",
-      "author": "David R.",
-      "email": "david.r@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-10T11:20:00Z",
-      "helpful": 8,
-      "response": null,
+      "id": 1042864602,
+      "title": "Made me sick - toxic smell!",
+      "body": "This board arrived with a horrible chemical smell that gave me terrible headaches and nausea. I got sick after just handling it. There must be something toxic in the materials. This is a health hazard and I demand a refund. DO NOT BUY!",
+      "rating": 1,
+      "productId": 8361625911481,
+      "productTitle": "The 3p Fulfilled Snowboard",
+      "author": "Emily Richardson",
+      "email": "emily.richardson+import14_iMuu@email.com",
+      "createdAt": "2026-01-17T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "negative",
+        "score": -1,
+        "textScore": -1,
+        "ratingBias": -0.3,
+        "positiveWords": [],
+        "negativeWords": [
+          "terrible",
+          "horrible",
+          "sick",
+          "hazard",
+          "refund"
+        ],
+        "isUrgent": true
+      }
+    },
+    {
+      "id": 1042864601,
+      "title": "Decent but expected more",
+      "body": "It's an okay board for the price. Nothing special but nothing terrible either. The edges dulled faster than I expected and the base needed waxing after just a few sessions. Average performance.",
+      "rating": 3,
+      "productId": 8361625747641,
+      "productTitle": "The Complete Snowboard",
+      "author": "Ryan O'Brien",
+      "email": "ryan.obrien@email.com",
+      "createdAt": "2026-01-17T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "negative",
+        "score": -1,
+        "textScore": -1,
+        "ratingBias": 0,
+        "positiveWords": [],
+        "negativeWords": [
+          "terrible"
+        ],
+        "isUrgent": false
+      }
+    },
+    {
+      "id": 1042864627,
+      "title": "Broken binding mount - requesting refund",
+      "body": "The binding mount was cracked right out of the box. Tried to contact support three times with no response. This is terrible customer service. The product is defective and I want my money back. Very frustrated with this whole experience.",
+      "rating": 2,
+      "productId": 8361625944249,
+      "productTitle": "The Multi-managed Snowboard",
+      "author": "Michael Foster",
+      "email": "michael.foster+import20_0icD@email.com",
+      "createdAt": "2026-01-16T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "negative",
+        "score": -1,
+        "textScore": -1,
+        "ratingBias": -0.3,
+        "positiveWords": [],
+        "negativeWords": [
+          "terrible",
+          "broken",
+          "defective",
+          "refund"
+        ],
+        "isUrgent": true
+      }
+    },
+    {
+      "id": 1042864603,
+      "title": "Not worth the price",
+      "body": "Pretty disappointed with this purchase. The board feels cheap despite the premium price tag. Flex is inconsistent and it chatters badly on ice. Expected much better quality for what I paid.",
+      "rating": 2,
+      "productId": 8361625682105,
+      "productTitle": "The Minimal Snowboard",
+      "author": "Lisa Thompson",
+      "email": "lisa.thompson+import19_8jAz@email.com",
+      "createdAt": "2026-01-16T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "neutral",
+        "score": -0.1,
+        "textScore": 0.2,
+        "ratingBias": -0.3,
+        "positiveWords": [
+          "worth",
+          "quality",
+          "premium"
+        ],
+        "negativeWords": [
+          "disappointed",
+          "bad"
+        ],
+        "isUrgent": false
+      }
+    },
+    {
+      "id": 1042864600,
+      "title": "Mixed feelings",
+      "body": "Has some good qualities - looks great and carves well on groomed runs. But struggles in powder and the toe edge feels weird. Might work for beginners but not ideal for intermediate riders.",
+      "rating": 3,
+      "productId": 8361625813177,
+      "productTitle": "The Hidden Snowboard",
+      "author": "Kevin Martinez",
+      "email": "kevin.martinez+import16_OOoy@email.com",
+      "createdAt": "2026-01-15T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "positive",
         "score": 1,
         "textScore": 1,
-        "ratingBias": 0.3,
+        "ratingBias": 0,
         "positiveWords": [
-          "perfect",
-          "recommend"
+          "great"
         ],
         "negativeWords": [],
         "isUrgent": false
       }
     },
     {
-      "id": "rev_005",
-      "productId": "prod_002",
+      "id": 1042864628,
+      "title": "Worst purchase ever - completely broken",
+      "body": "Board arrived with a massive crack down the center. How did this even pass quality control? This is the worst online shopping experience I've ever had. Broken garbage that should never have been shipped. I need a refund processed TODAY.",
+      "rating": 1,
+      "productId": 8361625878713,
+      "productTitle": "The Collection Snowboard: Oxygen",
+      "author": "Christina Lee",
+      "email": "christina.lee+import3_vaK2@email.com",
+      "createdAt": "2026-01-15T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "negative",
+        "score": -1,
+        "textScore": -0.72,
+        "ratingBias": -0.3,
+        "positiveWords": [
+          "quality"
+        ],
+        "negativeWords": [
+          "broken",
+          "worst",
+          "refund"
+        ],
+        "isUrgent": true
+      }
+    },
+    {
+      "id": 1042864361,
+      "title": "Absolutely love this board!",
+      "body": "This is hands down the best snowboard I've ever owned. The liquid design looks stunning on the slopes and the performance is incredible. Carves like a dream and handles powder beautifully. Worth every penny!",
       "rating": 5,
-      "title": "My cat won't leave it!",
-      "body": "Bought this for my senior cat and she immediately claimed it as her throne. The quality is amazing - soft, well-constructed, and the cover is removable for washing. She sleeps in it every single night now.",
-      "author": "Lisa P.",
-      "email": "lisa.p@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-16T20:00:00Z",
-      "helpful": 15,
-      "response": null,
+      "productId": 8361625977017,
+      "productTitle": "The Collection Snowboard: Liquid",
+      "author": "Sarah Mitchell",
+      "email": "sarah.mitchell+import_2H8CQsXWwSY@email.com",
+      "createdAt": "2026-01-14T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "positive",
+        "score": 1,
+        "textScore": 1,
+        "ratingBias": 0.3,
+        "positiveWords": [
+          "love",
+          "best",
+          "incredible",
+          "worth",
+          "beautiful"
+        ],
+        "negativeWords": [],
+        "isUrgent": false
+      }
+    },
+    {
+      "id": 1042864629,
+      "title": "Terrible quality - falling apart",
+      "body": "After only 3 days of use the top sheet is already peeling and delaminating. The edges are coming loose. For a board at this price point this is absolutely terrible quality. Very disappointed and will be disputing this charge if I don't get a refund.",
+      "rating": 2,
+      "productId": 8361625551033,
+      "productTitle": "The Videographer Snowboard",
+      "author": "Robert Johnson",
+      "email": "robert.johnson+import_oFNS1qHEKKc@email.com",
+      "createdAt": "2026-01-14T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "negative",
+        "score": -0.73,
+        "textScore": -0.43,
+        "ratingBias": -0.3,
+        "positiveWords": [
+          "quality"
+        ],
+        "negativeWords": [
+          "terrible",
+          "disappointed",
+          "refund"
+        ],
+        "isUrgent": true
+      }
+    },
+    {
+      "id": 1042864357,
+      "title": "Perfect for advanced riders",
+      "body": "I've been snowboarding for 15 years and this board exceeded my expectations. The responsiveness is amazing and it's super stable at high speeds. Highly recommend for experienced riders looking to upgrade.",
+      "rating": 5,
+      "productId": 8361625911481,
+      "productTitle": "The 3p Fulfilled Snowboard",
+      "author": "Marcus Chen",
+      "email": "marcus.chen+import9_jJXv@email.com",
+      "createdAt": "2026-01-13T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "positive",
         "score": 1,
@@ -181,104 +294,25 @@
         "ratingBias": 0.3,
         "positiveWords": [
           "amazing",
-          "quality",
-          "soft"
+          "perfect",
+          "recommend",
+          "exceeded"
         ],
         "negativeWords": [],
         "isUrgent": false
       }
     },
     {
-      "id": "rev_006",
-      "productId": "prod_002",
-      "rating": 2,
-      "title": "Fell apart after 2 weeks",
-      "body": "The bed looked great initially but the stitching started coming undone after just 2 weeks of use. For $80, I expected much better quality. Very disappointed.",
-      "author": "Robert H.",
-      "email": "robert.h@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-13T16:30:00Z",
-      "helpful": 7,
-      "response": null,
-      "sentiment": {
-        "label": "neutral",
-        "score": 0.08,
-        "textScore": 0.38,
-        "ratingBias": -0.3,
-        "positiveWords": [
-          "great",
-          "quality"
-        ],
-        "negativeWords": [
-          "disappointed"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_007",
-      "productId": "prod_002",
-      "rating": 3,
-      "title": "Decent but runs small",
-      "body": "The bed is comfortable and my cat likes it, but it's smaller than expected. I ordered 'Large' but it barely fits my average-sized cat. Make sure to check the dimensions before ordering.",
-      "author": "Amanda C.",
-      "email": "amanda.c@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-12T08:45:00Z",
-      "helpful": 4,
-      "response": null,
-      "sentiment": {
-        "label": "negative",
-        "score": -0.33,
-        "textScore": -0.33,
-        "ratingBias": 0,
-        "positiveWords": [
-          "comfortable"
-        ],
-        "negativeWords": [
-          "small"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_008",
-      "productId": "prod_003",
-      "rating": 5,
-      "title": "Best toy purchase ever!",
-      "body": "This bundle is incredible value. My Lab destroys most toys within days, but these have held up for over a month! The squeaky ball is his absolute favorite. Already planning to buy another set as backup.",
-      "author": "Chris B.",
-      "email": "chris.b@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-11T13:00:00Z",
-      "helpful": 9,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 1,
-        "textScore": 1,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "best",
-          "incredible",
-          "favorite"
-        ],
-        "negativeWords": [],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_009",
-      "productId": "prod_003",
+      "id": 1042864630,
+      "title": "Dangerous defect - almost injured!",
+      "body": "The edge came completely detached while I was riding and I almost crashed into a tree. This is a serious safety hazard! Someone is going to get seriously hurt. I'm contacting consumer protection about this dangerous product. Refund me now!",
       "rating": 1,
-      "title": "Choking hazard - dangerous!",
-      "body": "The rope toy came apart and my dog almost choked on the pieces! This is extremely dangerous and should be recalled immediately. I've contacted customer service and demanded a refund. Stay away from these toys!",
-      "author": "Patricia L.",
-      "email": "patricia.l@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-18T10:20:00Z",
-      "helpful": 2,
-      "response": null,
+      "productId": 8361625649337,
+      "productTitle": "The Collection Snowboard: Hydrogen",
+      "author": "Nicole Williams",
+      "email": "nicole.williams+import4_J-i-@email.com",
+      "createdAt": "2026-01-13T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "negative",
         "score": -1,
@@ -287,142 +321,74 @@
         "positiveWords": [],
         "negativeWords": [
           "dangerous",
-          "choked",
-          "choking",
           "hazard",
-          "refund",
-          "recalled"
+          "refund"
         ],
         "isUrgent": true
       }
     },
     {
-      "id": "rev_010",
-      "productId": "prod_003",
+      "id": 1042864631,
+      "title": "Pretty good for the style",
+      "body": "Nice minimalist design and rides pretty well. Good for casual weekend warriors. Not the most high-performance board but solid for cruising groomers and light park riding.",
       "rating": 4,
-      "title": "Good variety, fair price",
-      "body": "Nice selection of toys in this bundle. The quality varies - some are great, others are just okay. Overall happy with the purchase but wouldn't say it's exceptional.",
-      "author": "James W.",
-      "email": "james.w@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-09T15:45:00Z",
-      "helpful": 3,
-      "response": null,
+      "productId": 8361625682105,
+      "productTitle": "The Minimal Snowboard",
+      "author": "Alex Turner",
+      "email": "alex.turner+import_yLPsnuECZic@email.com",
+      "createdAt": "2026-01-12T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "positive",
-        "score": 1,
-        "textScore": 1,
+        "score": 0.3,
+        "textScore": 0,
         "ratingBias": 0.3,
-        "positiveWords": [
-          "great",
-          "happy",
-          "quality"
-        ],
-        "negativeWords": [],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_011",
-      "productId": "prod_004",
-      "rating": 5,
-      "title": "Finally something natural that works!",
-      "body": "I've been looking for a natural flea shampoo that actually works and this is it! Smells great, my dog's coat is soft, and no more fleas. Love that it doesn't have harsh chemicals. Will definitely repurchase.",
-      "author": "Emily S.",
-      "email": "emily.s@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-08T17:30:00Z",
-      "helpful": 11,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 1,
-        "textScore": 1,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "love",
-          "great",
-          "soft"
-        ],
-        "negativeWords": [],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_012",
-      "productId": "prod_004",
-      "rating": 1,
-      "title": "Caused skin irritation",
-      "body": "My poor dog broke out in a terrible rash after using this shampoo. Had to go to the vet for treatment. The 'natural' ingredients clearly aren't safe for all pets. Very upset about this experience.",
-      "author": "Nancy G.",
-      "email": "nancy.g@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-16T12:00:00Z",
-      "helpful": 6,
-      "response": null,
-      "sentiment": {
-        "label": "negative",
-        "score": -1,
-        "textScore": -1,
-        "ratingBias": -0.3,
         "positiveWords": [],
-        "negativeWords": [
-          "terrible",
-          "poor",
-          "rash",
-          "irritation",
-          "upset"
-        ],
-        "isUrgent": true
-      }
-    },
-    {
-      "id": "rev_013",
-      "productId": "prod_004",
-      "rating": 4,
-      "title": "Works well, bottle is small",
-      "body": "The shampoo works great and smells wonderful. My only complaint is the bottle is quite small for the price. I wish they offered larger sizes. Otherwise, very satisfied!",
-      "author": "Kevin D.",
-      "email": "kevin.d@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-07T09:00:00Z",
-      "helpful": 2,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 0.55,
-        "textScore": 0.25,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "wonderful",
-          "great",
-          "satisfied"
-        ],
-        "negativeWords": [
-          "small"
-        ],
+        "negativeWords": [],
         "isUrgent": false
       }
     },
     {
-      "id": "rev_014",
-      "productId": "prod_005",
-      "rating": 5,
-      "title": "Cat drinks so much more water now",
-      "body": "This fountain is amazing! My cat was never a big water drinker, but since getting this, she drinks constantly. The flowing water really attracts her. It's quiet, easy to clean, and looks nice too. Best purchase I've made for her health.",
-      "author": "Michelle A.",
-      "email": "michelle.a@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-15T21:15:00Z",
-      "helpful": 14,
-      "response": null,
+      "id": 1042864360,
+      "title": "Great board with minor issues",
+      "body": "Really solid board overall. Good flex pattern and nice pop for jumps. Only giving 4 stars because the bindings that came with it were a bit stiff at first, but they broke in nicely after a few runs.",
+      "rating": 4,
+      "productId": 8361625944249,
+      "productTitle": "The Multi-managed Snowboard",
+      "author": "Jennifer Adams",
+      "email": "jennifer.adams+import22_lqyP@email.com",
+      "createdAt": "2026-01-11T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "positive",
         "score": 1,
         "textScore": 1,
         "ratingBias": 0.3,
         "positiveWords": [
-          "amazing",
+          "great"
+        ],
+        "negativeWords": [],
+        "isUrgent": false
+      }
+    },
+    {
+      "id": 1042864358,
+      "title": "Best purchase I've made",
+      "body": "The Oxygen collection board is phenomenal. Light, responsive, and the graphics are fire. Got so many compliments on the mountain. Customer service was also excellent when I had questions about sizing.",
+      "rating": 5,
+      "productId": 8361625878713,
+      "productTitle": "The Collection Snowboard: Oxygen",
+      "author": "David Park",
+      "email": "david.park+import9_uJDm@email.com",
+      "createdAt": "2026-01-09T14:00:00+00:00",
+      "verified": "not-yet",
+      "sentiment": {
+        "label": "positive",
+        "score": 1,
+        "textScore": 1,
+        "ratingBias": 0.3,
+        "positiveWords": [
+          "excellent",
           "best"
         ],
         "negativeWords": [],
@@ -430,97 +396,16 @@
       }
     },
     {
-      "id": "rev_015",
-      "productId": "prod_005",
-      "rating": 2,
-      "title": "Stopped working after 3 weeks",
-      "body": "The pump died after only 3 weeks of use. Now it's just an expensive water bowl. Customer service was unhelpful and wouldn't replace it. Save your money and buy from a more reliable brand.",
-      "author": "Thomas J.",
-      "email": "thomas.j@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-14T14:00:00Z",
-      "helpful": 8,
-      "response": null,
-      "sentiment": {
-        "label": "negative",
-        "score": -0.63,
-        "textScore": -0.33,
-        "ratingBias": -0.3,
-        "positiveWords": [
-          "reliable"
-        ],
-        "negativeWords": [
-          "died",
-          "unhelpful"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_016",
-      "productId": "prod_005",
+      "id": 1042864359,
+      "title": "Good for filming days",
+      "body": "Bought this specifically for filming and it's perfect for that. Stable enough to hold a camera while riding. Wish it was a bit lighter but overall very happy with the purchase.",
       "rating": 4,
-      "title": "Great product, loud motor",
-      "body": "Love the concept and my cats love it. However, the motor is louder than I expected. It's fine during the day but at night you can definitely hear it. Otherwise a solid product.",
-      "author": "Stephanie F.",
-      "email": "stephanie.f@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-06T10:30:00Z",
-      "helpful": 5,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5,
-        "textScore": 0.2,
-        "ratingBias": 0.3,
-        "positiveWords": [
-          "love",
-          "great"
-        ],
-        "negativeWords": [
-          "loud"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_017",
-      "productId": "prod_001",
-      "rating": 2,
-      "title": "Shipping disaster",
-      "body": "The food itself might be okay, but the bag arrived completely torn open with kibble everywhere in the box. Half the product was unusable. Very poor packaging. Won't order again unless this is fixed.",
-      "author": "Richard N.",
-      "email": "richard.n@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-17T08:00:00Z",
-      "helpful": 4,
-      "response": null,
-      "sentiment": {
-        "label": "negative",
-        "score": -1,
-        "textScore": -1,
-        "ratingBias": -0.3,
-        "positiveWords": [],
-        "negativeWords": [
-          "poor",
-          "torn",
-          "unusable"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_018",
-      "productId": "prod_002",
-      "rating": 5,
-      "title": "Perfect for multi-cat household",
-      "body": "I have 3 cats and they all take turns using this bed. It's held up wonderfully despite heavy use. The non-slip bottom keeps it in place. Thinking about buying two more!",
-      "author": "Barbara E.",
-      "email": "barbara.e@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-05T19:45:00Z",
-      "helpful": 10,
-      "response": null,
+      "productId": 8361625551033,
+      "productTitle": "The Videographer Snowboard",
+      "author": "Amanda Torres",
+      "email": "amanda.torres+import5_i3Zp@email.com",
+      "createdAt": "2026-01-07T14:00:00+00:00",
+      "verified": "not-yet",
       "sentiment": {
         "label": "positive",
         "score": 1,
@@ -528,101 +413,19 @@
         "ratingBias": 0.3,
         "positiveWords": [
           "perfect",
-          "wonderful"
+          "happy"
         ],
         "negativeWords": [],
         "isUrgent": false
       }
-    },
-    {
-      "id": "rev_019",
-      "productId": "prod_003",
-      "rating": 3,
-      "title": "Mixed feelings",
-      "body": "Some toys are great, others are meh. The ball is fantastic but the tug rope is flimsy. It's an okay value but I'd rather pay more for consistently high-quality items.",
-      "author": "Andrew M.",
-      "email": "andrew.m@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-04T12:15:00Z",
-      "helpful": 1,
-      "response": null,
-      "sentiment": {
-        "label": "positive",
-        "score": 0.5,
-        "textScore": 0.5,
-        "ratingBias": 0,
-        "positiveWords": [
-          "fantastic",
-          "great",
-          "quality"
-        ],
-        "negativeWords": [
-          "flimsy"
-        ],
-        "isUrgent": false
-      }
-    },
-    {
-      "id": "rev_020",
-      "productId": "prod_005",
-      "rating": 1,
-      "title": "Complete waste of money",
-      "body": "Arrived broken, replacement also broken. Terrible quality control. Filter system is a gimmick. My cats were scared of the noise. Asked for refund, was denied. Worst pet product purchase ever. Avoid at all costs!",
-      "author": "George V.",
-      "email": "george.v@example.com",
-      "verifiedPurchase": true,
-      "createdAt": "2026-01-18T07:30:00Z",
-      "helpful": 0,
-      "response": null,
-      "sentiment": {
-        "label": "negative",
-        "score": -1,
-        "textScore": -0.85,
-        "ratingBias": -0.3,
-        "positiveWords": [
-          "quality"
-        ],
-        "negativeWords": [
-          "terrible",
-          "broken",
-          "worst",
-          "waste",
-          "refund",
-          "avoid",
-          "scared",
-          "denied"
-        ],
-        "isUrgent": true
-      }
     }
   ],
-  "summary": {
-    "totalReviews": 20,
-    "averageRating": 3.3,
-    "ratingDistribution": {
-      "1": 5,
-      "2": 3,
-      "3": 3,
-      "4": 5,
-      "5": 7
-    },
-    "sentimentBreakdown": {
-      "positive": 10,
-      "neutral": 3,
-      "negative": 7
-    }
-  },
-  "metadata": {
-    "generatedAt": "2026-01-18T12:00:00Z",
-    "source": "test-data",
-    "version": "1.0"
-  },
   "analysis": {
-    "timestamp": "2026-01-18T10:02:47.492Z",
-    "totalReviews": 20,
-    "positive": 12,
+    "timestamp": "2026-01-20T13:27:35.706Z",
+    "totalReviews": 15,
+    "positive": 7,
     "neutral": 1,
     "negative": 7,
-    "urgent": 4
+    "urgent": 6
   }
 }

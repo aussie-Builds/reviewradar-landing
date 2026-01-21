@@ -811,6 +811,12 @@ ul {
     font-weight: 500;
 }
 
+.no-reviews-hint {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 400;
+}
+
 /* Urgent Summary Stat */
 .summary-stat.urgent {
     border-color: #FED7AA;

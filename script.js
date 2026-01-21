@@ -50,8 +50,9 @@ function formatDate(dateStr) {
     return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 }
 
-// Get product name by ID
-function getProductName(productId) {
+// Get product name by ID or use productTitle directly
+function getProductName(productId, productTitle) {
+    if (productTitle) return productTitle;
     const product = productsMap[productId];
     return product ? product.title : 'Unknown Product';
 }
@@ -96,7 +97,7 @@ function createReviewCard(review) {
     ` : '';
 
     // Product name
-    const productName = getProductName(review.productId);
+    const productName = getProductName(review.productId, review.productTitle);
 
     return `
         <div class="review-card${negativeClass}${urgentClass}" data-urgent="${isUrgent}" data-sentiment="${review.sentiment.label}">
@@ -183,9 +184,14 @@ function applyFilterAndSort() {
 
     // Display reviews
     if (reviews.length === 0) {
+        const isFilteredEmpty = currentFilter !== 'all';
         reviewsGrid.innerHTML = `
             <div class="no-reviews">
-                <p>No ${currentFilter} reviews found.</p>
+                ${isFilteredEmpty
+                    ? `<p>No ${currentFilter} reviews found.</p>`
+                    : `<p>No reviews found.</p>
+                       <p class="no-reviews-hint">Make sure Judge.me has reviews imported for your store.</p>`
+                }
             </div>
         `;
     } else {
